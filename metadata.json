@@ -1,0 +1,5 @@
+{
+  "name": "Argus-SQL Research Workbench",
+  "description": "Interactive benchmark analysis, failure triage, pipeline sandbox, and guardrail verification workbench for the Argus-SQL NL2SQL research framework.",
+  "requestFramePermissions": []
+}
